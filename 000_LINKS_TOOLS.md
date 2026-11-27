@@ -5,6 +5,7 @@
 - https://github.com/ambionics/phpggc (Gadgets PHP)
 - https://github.com/testssl/testssl.sh (SSL)
 - https://github.com/synacktiv/dicozorus (Wordlists)
+- https://github.com/repplus (Burp in Chrome)
 
 # Links
 
